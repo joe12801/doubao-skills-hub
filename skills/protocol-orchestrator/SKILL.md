@@ -23,6 +23,8 @@ description: "把「把某个接口或页面交互变成可重复执行脚本」
 - 期望产物：算法说明 / 可运行脚本 / 自动化测试模块 / 只要结论
 - 时间盒：单次实验，还是长期可维护的模块
 
+若这一单是要交付给别人的（外包/内部项目），再加一步：按 `references/intake.md` 过筛单四问、按四块构成估工作量、从最弱风控入口开始取证。别先动手再谈范围。
+
 ### 2 判型
 
 按 `references/routing.md` 的信号词表打分，选出专项。**只读候选专项的 description，不要预先打开正文**。平票或信号冲突的判定规则也在那份文件里。
@@ -44,7 +46,7 @@ description: "把「把某个接口或页面交互变成可重复执行脚本」
 | 需求信号 | 专项 skill | 状态 |
 |---|---|---|
 | 接口参数、签名、token、加密字段、防重放 | `protocol-recovery` | 已安装 |
-| 滑块、点选、字符验证码、人机校验 | `captcha-handling` | 未建，缺则走通用流程 |
+| 滑块、点选、字符验证码、人机校验 | `captcha-handling` | 已安装 |
 | 小程序 `appkey` / `encData` / `wx.*` 请求 | `miniapp-protocol` | 未建 |
 | APK 内 `.so` 返回值、JNI 校验 | `native-verify` | 未建 |
 | 只有输入输出、拿不到任何代码 | `protocol-recovery` 的黑盒分支 | 已覆盖 |
@@ -83,3 +85,4 @@ description: "把「把某个接口或页面交互变成可重复执行脚本」
 - `references/routing.md` — 判型细则、信号词表、平票规则、新增专项的模板与反模式
 - `references/delivery.md` — 三段交付契约、验收报告模板、产物目录结构
 - `references/env-layer.md` — 四态阶梯（纯算法/代码执行/补环境/浏览器取证）、取证三步、补环境纪律、卡点诊断表、反模式
+- `references/intake.md` — 筛单四问、报价四块构成、入口风险分层、交付清单、版本追踪
