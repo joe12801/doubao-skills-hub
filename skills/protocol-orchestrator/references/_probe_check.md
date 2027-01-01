@@ -1,3 +1,0 @@
-- `references/delivery-modes.md` — 四种交付形态与计价、半自动化边界、环境绑定类 403 诊断、AI 在 403 上的默认行为
-- `references/mobile-entry.md` — 移动端六问判层（壳/dex/native/Flutter/Unity/服务端）、四形态选交付、工具链、八个最贵的坑、停止条件
-- `references/evidence-labels.md` — 证据四标签（已观测/已推断/未验证/未知）、负结果三形（不存在/存在但读不到/探针没覆盖）、必须命中的对照
