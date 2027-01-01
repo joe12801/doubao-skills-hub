@@ -1,0 +1,7 @@
+interface:
+  display_name: "协议还原调度"
+  short_description: "判型、分派、统一交付：把专项技能串成流水线"
+  default_prompt: "使用 $protocol-orchestrator 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
