@@ -110,6 +110,7 @@ python3 scripts/sign_verify.py samples/ok.jsonl --module my_algo.py:sign --field
 
 - `references/playbook.md` — 七步的详细操作清单、检查表、失败诊断表
 - `references/prompts.md` — 给 AI 的提示词模板与多模型分工建议，可直接复用到 Claude/GPT/Gemini
+- `references/full-prompt.md` — 整段可直接复制的六步流水线提示词（换目标只改占位符）
 - `references/scenarios.md` — 六大场景的接入口与专属技巧
 - `scripts/sample_diff.py` — 样本差分与字段形态统计
 - `scripts/sign_verify.py` — 逐字节验证与分歧定位
