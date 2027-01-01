@@ -1,0 +1,36 @@
+{
+  "threshold": 3,
+  "tie_break": ["native-verify", "miniapp-protocol", "captcha-handling", "protocol-recovery", "generic"],
+  "specialties": {
+    "protocol-recovery": {
+      "strong": ["签名", "sign", "token", "加密参数", "防重放", "接口对齐", "协议兼容", "回放脚本", "加密字段", "参数校验失败"],
+      "weak": ["抓包", "请求头", "回归测试", "重试", "限速"],
+      "veto": ["滑块", "拖拽", "点选", "字符验证码"]
+    },
+    "captcha-handling": {
+      "strong": ["滑块", "拖拽", "点选", "字符验证码", "人机校验", "轨迹", "验证码", "风控页"],
+      "weak": ["验证", "二次校验", "指纹"],
+      "veto": ["已有现成 token"]
+    },
+    "miniapp-protocol": {
+      "strong": ["小程序", "wxapkg", "wx.login", "appkey", "encData"],
+      "weak": ["微信端", "内嵌页", "H5 套壳"],
+      "veto": ["纯网页"]
+    },
+    "native-verify": {
+      "strong": ["apk", "aab", "dex", "smali", "so 文件", ".so", "jni", "frida", "加固", "壳", "重打包", "重签", "unity", "il2cpp", "flutter"],
+      "weak": ["arm", "崩溃", "反调试", "签名在包体里"],
+      "veto": ["只有 java", "只有 kotlin"]
+    },
+    "generic": {
+      "strong": ["只有输入输出", "拿不到包体", "无代码可读"],
+      "weak": ["说不清形态", "样本少"],
+      "veto": []
+    }
+  },
+  "notes": {
+    "scoring": "强信号 +3，弱信号 +1，命中否决信号直接出局；最高分 ≥ threshold 才分派给该专项",
+    "tie": "同分按 tie_break 顺序，越靠外层（包体/平台）越优先",
+    "authorization": "任何打分之前先过 case-contract 的授权门；授权未 granted 只能做离线样本"
+  }
+}
