@@ -1,0 +1,7 @@
+interface:
+  display_name: "接口协议还原"
+  short_description: "样本驱动，让 AI 对齐接口签名并落成本地代码"
+  default_prompt: "使用 $protocol-recovery 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true

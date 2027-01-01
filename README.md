@@ -7,6 +7,7 @@ Doubao Agent 技能（Skill）集合，每个子目录是一个可独立安装�
 | 技能 | 说明 |
 |---|---|
 | [sspanel-purchase](skills/sspanel-purchase/) | SSPanel-UIM 面板登录、充值出码、后台监控到账、自动购买套餐并取回订阅链接 |
+| [protocol-recovery](skills/protocol-recovery/) | 接口协议还原：用「AI 接管环境 + 最少人工样本 + 单变量差分 + 逐字节验证」把签名/加密/token/挑战式交互还原为可独立运行的纯协议实现，附差分与验证脚本 |
 
 ## 安装
 
