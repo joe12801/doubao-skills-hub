@@ -1,0 +1,7 @@
+interface:
+  display_name: "人机校验对齐"
+  short_description: "判形态、录样本、参数化：把人机校验做成可复现流程"
+  default_prompt: "使用 $captcha-handling 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
